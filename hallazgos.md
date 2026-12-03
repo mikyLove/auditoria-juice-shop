@@ -11,7 +11,7 @@
 
 | Campo | Detalle |
 | --- | --- |
-| Nombres y Apellidos |  |
+| Nombres y Apellidos | Guevara Mamani, Miguel Gonzalo |
 | Sistema auditado | Juice Shop (empresa simulada Cóndor Andino S.A.C.) |
 | Fecha de la prueba | 03/12/2026 |
 | Entorno (URL) | http://localhost:3000 |
